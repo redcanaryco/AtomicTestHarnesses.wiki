@@ -36,6 +36,7 @@ Be sure to replace `<tag>` with one of these supported arguments:
 - `T1218` Tests for Signed Binary Proxy Execution
 - `T1218.001` Tests for Signed Binary Proxy Execution: Compiled HTML File
 - `T1218.005` Tests for Signed Binary Proxy Execution: Mshta
+- `T1543.003` Tests for Create or Modify System Process: Windows Service
 - `T1574.012` Tests for Hijack Execution Flow: COR_PROFILER
 
 ### Retrieving test output
