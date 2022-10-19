@@ -1,6 +1,6 @@
 AtomicTestHarnesses is a library that simulates and validates attack technique execution. It consists of a Powershell module for running attack techniques on Windows and also a Python package for running on macOS and Linux
 
-## [Getting started - Windows](https://github.com/redcanaryco/AtomicTestHarnesses/wiki/Getting-started)
+## [Getting started - Windows](https://github.com/redcanaryco/AtomicTestHarnesses/wiki/Getting-started-on-Windows)
 
 Your guide to installing and using AtomicTestHarnesses on Windows
 
